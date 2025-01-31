@@ -1,7 +1,7 @@
 # Handheld Gaming Console Controller
 
 This repository showcases the design, prototyping, and potential development of a detachable handheld gaming controller tailored for mobile devices. Whether you're a casual gamer or a dedicated enthusiast, this controller offers a professional-grade experience for on-the-go gaming.
-
+![](https://raw.githubusercontent.com/kshitij9292/Handheld_Gaming_Console_Controller/refs/heads/main/3.png)
 # Key Features
 
 * Ergonomic and Modular Design
@@ -21,6 +21,7 @@ This repository showcases the design, prototyping, and potential development of 
 * Cross-Platform Compatibility (Planned)
 * Out-of-the-box support for Android devices with potential support for iOS and PC gaming with updates.
 * Open firmware for community contributions and potential customizations.
+![](https://raw.githubusercontent.com/kshitij9292/Handheld_Gaming_Console_Controller/refs/heads/main/2.png)
 # Applications
 
  Perfect for mobile cloud gaming services like Xbox Cloud Gaming, GeForce Now, and PlayStation Remote Play.
